@@ -1,0 +1,11 @@
+# script
+git.sh
+/scripts
+# checkpoints
+# paths to teacher weights, data, output
+/download_ckpts
+/data
+/output
+*.pyc
+__pycache__/
+wandb/
